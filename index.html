@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>suguna fabrics | Home</title>
+    <style>
+        /* ======== GLOBAL STYLES ======== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #E4C7B7;
+            color: #D97B3E;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ======== HEADER ======== */
+        header {
+            background-color: #C0856B;
+            color: #000000;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header h1 {
+            font-size: 1.8em;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            margin-left: 25px;
+            font-weight: 500;
+            color: #fff;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #f9a826;
+        }
+
+        /* ======== HERO SECTION ======== */
+        .hero {
+            background: linear-gradient(to right, #E4C7B7, #E4C7B7);
+            color: #D97B3E;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            color: #333;
+        }
+
+        /* ======== PRODUCTS SECTION ======== */
+        .products {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .products h2 {
+            font-size: 2em;
+            margin-bottom: 40px;
+            color: #222;
+            position: relative;
+        }
+
+        .products h2::after {
+            content: "";
+            width: 80px;
+            height: 3px;
+            background: #f9a826;
+            position: absolute;
+            left: 50%;
+            bottom: -10px;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+            text-align: left;
+        }
+
+        .product-info h3 {
+            font-size: 1.2em;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .product-info p {
+            font-size: 0.95em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 1.1em;
+            color: #f9a826;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #f9a826;
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 5px;
+            font-size: 0.9em;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #e69100;
+        }
+
+        /* ======== FOOTER ======== */
+        footer {
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+            }
+
+            .hero h2 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>suguna fabrics</h1>
+        <nav>
+            <a href="login.html">login</a>
+            <a href="order.html">orders</a>
+            <a href="cart.html">cart</a>
+            <a href="contact.html">contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h2>Welcome to suguna fabrics</h2>
+        <p>Find the best fabrics at unbeatable prices.</p>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="sarees" id="513">
+        <h2>Our Best Products</h2>
+
+        <div class="sarees">
+            <!-- Product 1 -->
+            <div class="sarees">
+                <img src="ABC.jpg" alt="Product 1">
+                <div class="sarees">
+                    <h3>ikath cloth</h3>
+                    <p>High-quality clouth and comfortable for everyday use.</p>
+                    <span class="price">399</span><br><br>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="fabrics">
+                <img src="PREM.jpg" alt="Product 2">
+                <div class="fabrics">
+                    <h3>net cloth</h3>
+                    <p>girls festival wear</p>
+                    <span class="price">129.99</span><br><br>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://picsum.photos/400/300?random=3" alt="Product 3">
+                <div class="product-info">
+                    <h3>Bluetooth Speaker</h3>
+                    <p>Powerful sound in a compact, portable design.</p>
+                    <span class="price">$59.99</span><br><br>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="https://picsum.photos/400/300?random=4" alt="Product 4">
+                <div class="product-info">
+                    <h3>Gaming Mouse</h3>
+                    <p>Precision and comfort for serious gamers.</p>
+                    <span class="price">$49.99</span><br><br>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2025 My Shop. All Rights Reserved.
+    </footer>
+
+</body>
+</html>

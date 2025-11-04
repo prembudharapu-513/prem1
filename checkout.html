@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <style>
+    body { font-family:Poppins,sans-serif; background:#fff5fa; }
+    .checkout { max-width:400px; margin:50px auto; background:white; padding:20px; border-radius:10px; }
+    input { width:100%; padding:10px; margin:10px 0; border:1px solid #ddd; border-radius:6px; }
+    button { background:#e83e8c; color:white; border:none; padding:10px 15px; border-radius:6px; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <main class="checkout">
+    <h2>Checkout</h2>
+    <div id="summary"></div>
+    <input id="address" placeholder="Address">
+    <button id="pay">Pay Now</button>
+  </main>
+
+  <script src="./assets/api.js"></script>
+  <script src="./assets/cart.js"></script>
+  <script>
+    const c = getCart();
+    document.getElementById("summary").innerText =
+      `Items: ${c.length} | Total: ₹${c.reduce((a,b)=>a+b.price*b.qty,0)}`;
+    document.getElementById("pay").onclick = ()=>alert("Payment feature will work after backend setup!");
+  </script>
+</body>
+</html>

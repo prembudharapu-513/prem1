@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Poppins, sans-serif; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      background: #FFF5E8; color: #D97B3E; padding: 10px 20px;
+    }
+    header h1 { margin: 0; font-size: 22px; }
+    header nav a { color: #D97B3E; margin-left: 15px; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap: 20px; }
+    .card { background:#D97B3E; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1); padding:10px; text-align:center; }
+    .card img{ width:100%; height:200px; object-fit:cover; }
+    button { background:#FFF5E8; border:none; color:#D97B3E; padding:8px 12px; border-radius:6px; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>sugunafabrics</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="checkout.html">Checkout</a>
+    </nav>
+  </header>
+
+  <main style="padding:20px;">
+    <h2>Your Cart</h2>
+    <div id="cart" class="grid"></div>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <a href="checkout.html"><button>Proceed to Checkout</button></a>
+  </main>
+
+  <script src="./assets/cart.js"></script>
+  <script>renderCart();</script>
+</body>
+</html>
